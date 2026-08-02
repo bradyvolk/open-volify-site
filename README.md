@@ -2,7 +2,7 @@
 
 Marketing, product, and community pages for [open-volify.org](https://open-volify.org/).
 
-This is a separate repo from [open-volify](https://github.com/bradyvolk/open-volify), the self-hostable platform itself — this repo is just the public-facing site, split out to keep the platform repo focused on the product.
+This is a separate repo from [open-volify](https://github.com/bradyvolk/open-volify), the self-hostable platform itself -- this repo is just the public-facing site.
 
 ## Dev Commands
 
