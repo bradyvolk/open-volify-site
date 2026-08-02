@@ -1,0 +1,9 @@
+aws_region   = "us-east-1"
+environment  = "production"
+project_name = "open-volify-site"
+
+# Leave domain_name/acm_certificate_arn unset until the first deploy is
+# verified on the *.cloudfront.net domain. See Task 8 of the
+# site-repo-split plan (in the open-volify repo) for the cutover sequence.
+# domain_name         = "open-volify.org"
+# acm_certificate_arn = "arn:aws:acm:us-east-1:123456789012:certificate/xxx"
